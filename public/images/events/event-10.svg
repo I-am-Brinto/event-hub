@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="bg10" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131826"/>
+      <stop offset="55%" stop-color="#1F2437"/>
+      <stop offset="100%" stop-color="#36221D"/>
+    </linearGradient>
+    <radialGradient id="amber10" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#F26B27" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#131826" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg10)"/>
+  <rect width="800" height="450" fill="url(#amber10)"/>
+
+  <!-- Warm Edison Bulb Bokeh -->
+  <circle cx="145" cy="92" r="26" fill="#FBBF24" fill-opacity="0.16"/>
+  <circle cx="145" cy="92" r="8" fill="#FDE68A"/>
+  <circle cx="640" cy="108" r="34" fill="#F26B27" fill-opacity="0.18"/>
+  <circle cx="640" cy="108" r="9" fill="#FFB27D"/>
+  <circle cx="242" cy="148" r="18" fill="#FBBF24" fill-opacity="0.14"/>
+  <circle cx="548" cy="76" r="16" fill="#FDE68A" fill-opacity="0.18"/>
+
+  <!-- Vinyl Record Backdrop -->
+  <circle cx="400" cy="228" r="138" fill="#11131B" stroke="#F26B27" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="400" cy="228" r="108" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5"/>
+  <circle cx="400" cy="228" r="78" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5"/>
+  <circle cx="400" cy="228" r="46" fill="#F26B27"/>
+  <circle cx="400" cy="228" r="12" fill="#131826"/>
+
+  <!-- Stylized Acoustic / Brass Curves -->
+  <path d="M120 330 C215 240, 295 365, 400 286 C505 205, 585 335, 685 245" stroke="#FBBF24" stroke-width="4" stroke-linecap="round"/>
+  <path d="M90 358 C195 276, 285 390, 400 315 C515 240, 595 362, 710 278" stroke="#F26B27" stroke-width="2.5" stroke-opacity="0.7" stroke-linecap="round"/>
+
+  <!-- Floating Brass Musical Notes -->
+  <g fill="#FFF2EA">
+    <circle cx="232" cy="232" r="11"/>
+    <rect x="240" y="176" width="4.5" height="56" rx="2"/>
+    <path d="M240 176 L276 168 V180 L240 188 Z" fill="#FBBF24"/>
+    <circle cx="268" cy="224" r="11"/>
+    <rect x="272" y="168" width="4.5" height="56" rx="2"/>
+
+    <circle cx="566" cy="214" r="11"/>
+    <rect x="574" y="158" width="4.5" height="56" rx="2"/>
+    <path d="M574 158 Q596 166 594 184" stroke="#F26B27" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

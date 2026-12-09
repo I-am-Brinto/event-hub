@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F8F6"/>
+      <stop offset="100%" stop-color="#ECEAE2"/>
+    </linearGradient>
+    <linearGradient id="spot5" x1="400" y1="0" x2="400" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFF2EA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg5)"/>
+  <!-- Gallery Floor -->
+  <rect x="0" y="366" width="800" height="84" fill="#E3E0D6"/>
+  <line x1="0" y1="366" x2="800" y2="366" stroke="#CFCBC0" stroke-width="2"/>
+
+  <!-- Ceiling Track & Spotlight -->
+  <polygon points="290,0 510,0 640,366 160,366" fill="url(#spot5)"/>
+  <line x1="180" y1="18" x2="620" y2="18" stroke="#1A1D26" stroke-width="3"/>
+  <rect x="386" y="10" width="28" height="16" rx="4" fill="#1A1D26"/>
+
+  <!-- Left Framed Canvas -->
+  <rect x="78" y="102" width="146" height="196" rx="6" fill="#FFFFFF" stroke="#1A1D26" stroke-width="5"/>
+  <rect x="96" y="120" width="110" height="160" fill="#F8F8F6"/>
+  <path d="M96 280 A55 55 0 0 1 206 280 Z" fill="#1A1D26"/>
+  <circle cx="151" cy="176" r="28" fill="#F26B27"/>
+
+  <!-- Center Hero Bauhaus Canvas -->
+  <rect x="266" y="64" width="268" height="254" rx="8" fill="#FFFFFF" stroke="#1A1D26" stroke-width="7"/>
+  <rect x="290" y="88" width="220" height="206" fill="#FFFDF9"/>
+  <rect x="290" y="88" width="108" height="108" fill="#FFF2EA"/>
+  <circle cx="408" cy="172" r="64" fill="#F26B27"/>
+  <path d="M312 294 L312 186 C312 152 364 152 364 186 L364 294 Z" fill="#1D4ED8" fill-opacity="0.88"/>
+  <rect x="394" y="216" width="96" height="58" rx="29" fill="#1A1D26"/>
+  <circle cx="456" cy="128" r="18" fill="#FBBF24"/>
+
+  <!-- Right Framed Canvas -->
+  <rect x="576" y="102" width="146" height="196" rx="6" fill="#FFFFFF" stroke="#1A1D26" stroke-width="5"/>
+  <rect x="594" y="120" width="110" height="160" fill="#1A1D26"/>
+  <path d="M594 230 Q649 162 704 218 L704 280 L594 280 Z" fill="#F26B27"/>
+  <circle cx="662" cy="162" r="20" fill="#FFF2EA"/>
+
+  <!-- Gallery Bench -->
+  <rect x="305" y="378" width="190" height="16" rx="6" fill="#1A1D26"/>
+  <rect x="328" y="394" width="10" height="26" fill="#78716C"/>
+  <rect x="462" y="394" width="10" height="26" fill="#78716C"/>
+</svg>

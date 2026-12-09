@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="0" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2EA"/>
+      <stop offset="52%" stop-color="#FDE1CF"/>
+      <stop offset="100%" stop-color="#D7EBE4"/>
+    </linearGradient>
+    <radialGradient id="sunrise8" cx="50%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#F26B27" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#FF9E64" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFF2EA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg8)"/>
+  <rect width="800" height="450" fill="url(#sunrise8)"/>
+
+  <!-- Radiant Sun Halos -->
+  <circle cx="400" cy="205" r="136" fill="#FFFFFF" fill-opacity="0.35"/>
+  <circle cx="400" cy="205" r="96" fill="#FFB27D" fill-opacity="0.55"/>
+  <circle cx="400" cy="205" r="64" fill="#F26B27"/>
+
+  <!-- Layered Misty Mountains -->
+  <path d="M0 296 Q140 218 286 276 Q435 202 588 264 Q702 224 800 272 L800 450 L0 450 Z" fill="#8FB9AA" fill-opacity="0.6"/>
+  <path d="M0 326 Q180 256 362 312 Q536 248 696 306 L800 288 L800 450 L0 450 Z" fill="#4E8577" fill-opacity="0.72"/>
+  <path d="M0 364 Q220 330 400 356 Q590 382 800 342 L800 450 L0 450 Z" fill="#1F5146"/>
+
+  <!-- Calm Water Sun Reflection -->
+  <rect x="330" y="376" width="140" height="6" rx="3" fill="#FFF2EA" fill-opacity="0.65"/>
+  <rect x="352" y="394" width="96" height="5" rx="2.5" fill="#FFB27D" fill-opacity="0.65"/>
+  <rect x="372" y="410" width="56" height="4" rx="2" fill="#FFF2EA" fill-opacity="0.5"/>
+
+  <!-- Minimalist Lotus / Breathwork Symbol -->
+  <path d="M400 242 C384 268, 384 294, 400 310 C416 294, 416 268, 400 242 Z" fill="#FFF2EA" fill-opacity="0.95"/>
+  <path d="M396 308 C370 296, 356 274, 366 254 C382 264, 392 284, 396 308 Z" fill="#FFF2EA" fill-opacity="0.75"/>
+  <path d="M404 308 C430 296, 444 274, 434 254 C418 264, 408 284, 404 308 Z" fill="#FFF2EA" fill-opacity="0.75"/>
+</svg>

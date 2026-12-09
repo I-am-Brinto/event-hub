@@ -1,103 +1,41 @@
-import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight, CalendarDays, MapPin, Sparkles, TicketCheck } from "lucide-react";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+import { EventCard } from "@/components/events/EventCard";
+import { Button } from "@/components/ui";
+import { getAuthContext } from "@/lib/auth/session";
+import { getDbMode } from "@/lib/db";
+import { listEvents } from "@/services/event.service";
 
-export default function Home() {
-  return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+export default async function Home() {
+  const [{ user }, rawEvents] = await Promise.all([
+    getAuthContext(),
+    listEvents({ status: "published", featured: true, limit: 3 }),
+  ]);
+  const events = JSON.parse(JSON.stringify(rawEvents)) as typeof rawEvents;
+  const mode = getDbMode();
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+  return <>
+    <Navbar user={user} mode={mode} />
+    <main>
+      <section className="relative overflow-hidden bg-[#1A1D26] text-white">
+        <div className="absolute inset-0 opacity-20" style={{ backgroundImage: "radial-gradient(circle at 75% 20%, #F26B27 0, transparent 34%), radial-gradient(circle at 10% 100%, #a34d26 0, transparent 38%)" }} />
+        <div className="relative mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-6 sm:py-28 lg:grid-cols-[1.1fr_.9fr] lg:px-8">
+          <div className="max-w-2xl self-center">
+            <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold text-orange-200"><Sparkles size={14}/> Find your next great experience</span>
+            <h1 className="mt-7 text-5xl leading-[1.06] font-extrabold tracking-tight sm:text-6xl">Make room for <span className="text-[#FF9864]">something</span> unforgettable.</h1>
+            <p className="mt-6 max-w-xl text-base leading-7 text-white/70">Discover thoughtful gatherings, live shows, and ideas worth sharing. Your next favorite day starts here.</p>
+            <div className="mt-8 flex flex-wrap gap-3"><Link href="/events"><Button size="lg" pill rightIcon={<ArrowRight size={16}/>}>Explore events</Button></Link><Link href="/signup?role=organizer"><Button size="lg" variant="outline" pill className="border-white/20 bg-white/5 text-white hover:bg-white/10">Host an event</Button></Link></div>
+            <div className="mt-10 flex flex-wrap gap-x-7 gap-y-3 text-sm text-white/60"><span className="flex items-center gap-2"><TicketCheck size={16} className="text-[#FF9864]"/>Easy, secure booking</span><span className="flex items-center gap-2"><CalendarDays size={16} className="text-[#FF9864]"/>Experiences for every week</span><span className="flex items-center gap-2"><MapPin size={16} className="text-[#FF9864]"/>Local and beyond</span></div>
+          </div>
+          <div className="hidden items-center justify-center lg:flex"><div className="relative w-full max-w-md rounded-[2rem] border border-white/10 bg-white/[.07] p-5 shadow-2xl backdrop-blur"><div className="grid grid-cols-2 gap-4">{[1,4,7,10].map((n,i)=><div key={n} className={`overflow-hidden rounded-2xl ${i===0||i===3?"translate-y-5":""}`}><img src={`/images/events/event-${n}.svg`} alt="Illustrated event" className="aspect-square w-full object-cover"/></div>)}</div><div className="absolute -bottom-5 -left-6 rounded-2xl bg-white px-5 py-4 text-[#1A1D26] shadow-xl"><p className="text-xs text-stone-500">Your next story</p><p className="mt-1 font-bold">Starts with a ticket.</p></div></div></div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
-  );
+      </section>
+      <section id="categories" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8"><div className="flex items-end justify-between gap-4"><div><p className="text-sm font-bold tracking-wide text-[#F26B27] uppercase">Handpicked for you</p><h2 className="mt-2 text-3xl font-extrabold tracking-tight">Featured experiences</h2></div><Link href="/events" className="hidden items-center gap-2 text-sm font-bold text-[#F26B27] sm:flex">View all events <ArrowRight size={16}/></Link></div>
+      {events.length ? <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{events.map(event=><EventCard key={event.id} event={event}/>)}</div> : <div className="mt-8 rounded-3xl border border-dashed border-stone-300 bg-white p-12 text-center"><p className="font-semibold">New experiences are on the way.</p><p className="mt-2 text-sm text-stone-500">Browse all upcoming events and find something for you.</p><Link href="/events" className="mt-4 inline-block font-bold text-[#F26B27]">Explore events <ArrowRight className="inline" size={15}/></Link></div>}
+      </section>
+      <section id="how-it-works" className="bg-white"><div className="mx-auto grid max-w-7xl gap-8 px-4 py-16 sm:px-6 md:grid-cols-3 lg:px-8">{[["01","Find your thing","Browse events by date, place, or what you love."],["02","Save your spot","Choose tickets and reserve them in a few clicks."],["03","Show up and enjoy","Your plans are set. The good part is next."]].map(([n,t,d])=><article key={n} className="rounded-2xl border border-[#EFEFEA] p-6"><span className="text-sm font-extrabold text-[#F26B27]">{n}</span><h3 className="mt-4 text-lg font-bold">{t}</h3><p className="mt-2 text-sm leading-6 text-stone-500">{d}</p></article>)}</div></section>
+    </main><Footer/>
+  </>;
 }

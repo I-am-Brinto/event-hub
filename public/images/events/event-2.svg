@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121622"/>
+      <stop offset="60%" stop-color="#1A2033"/>
+      <stop offset="100%" stop-color="#261E2B"/>
+    </linearGradient>
+    <radialGradient id="aiCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F26B27" stop-opacity="0.5"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#121622" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nodeLine" x1="120" y1="80" x2="680" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#F26B27" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  <rect width="800" height="450" fill="url(#aiCore)"/>
+
+  <!-- Precision Isometric Tech Grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/>
+    <line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/>
+    <line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+
+  <!-- Orbital Rings -->
+  <circle cx="400" cy="225" r="168" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <circle cx="400" cy="225" r="118" stroke="#F26B27" stroke-opacity="0.4" stroke-width="2"/>
+  <ellipse cx="400" cy="225" rx="230" ry="76" transform="rotate(-18 400 225)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Neural Lattice Connections -->
+  <g stroke="url(#nodeLine)" stroke-width="2">
+    <line x1="145" y1="130" x2="275" y2="165"/>
+    <line x1="145" y1="130" x2="230" y2="290"/>
+    <line x1="275" y1="165" x2="400" y2="225"/>
+    <line x1="230" y1="290" x2="400" y2="225"/>
+    <line x1="275" y1="165" x2="355" y2="92"/>
+    <line x1="355" y1="92" x2="525" y2="145"/>
+    <line x1="400" y1="225" x2="525" y2="145"/>
+    <line x1="400" y1="225" x2="548" y2="305"/>
+    <line x1="525" y1="145" x2="665" y2="118"/>
+    <line x1="525" y1="145" x2="655" y2="258"/>
+    <line x1="548" y1="305" x2="655" y2="258"/>
+    <line x1="230" y1="290" x2="390" y2="365"/>
+    <line x1="390" y1="365" x2="548" y2="305"/>
+  </g>
+
+  <!-- Central Geometric AI Hexagon Core -->
+  <polygon points="400,152 464,189 464,261 400,298 336,261 336,189" fill="#1A1D26" stroke="#F26B27" stroke-width="3"/>
+  <polygon points="400,174 445,200 445,250 400,276 355,250 355,200" fill="#F26B27" fill-opacity="0.18" stroke="#FF9E64" stroke-width="1.5"/>
+  <circle cx="400" cy="225" r="22" fill="#F26B27"/>
+  <circle cx="400" cy="225" r="9" fill="#FFF2EA"/>
+
+  <!-- Peripheral Glowing Nodes -->
+  <g>
+    <circle cx="145" cy="130" r="10" fill="#1A1D26" stroke="#38BDF8" stroke-width="3"/>
+    <circle cx="275" cy="165" r="12" fill="#1A1D26" stroke="#F26B27" stroke-width="3"/>
+    <circle cx="230" cy="290" r="11" fill="#1A1D26" stroke="#38BDF8" stroke-width="3"/>
+    <circle cx="355" cy="92" r="9" fill="#FFF2EA" stroke="#F26B27" stroke-width="3"/>
+    <circle cx="525" cy="145" r="13" fill="#F26B27"/>
+    <circle cx="525" cy="145" r="5" fill="#FFFFFF"/>
+    <circle cx="548" cy="305" r="11" fill="#1A1D26" stroke="#FBBF24" stroke-width="3"/>
+    <circle cx="665" cy="118" r="9" fill="#1A1D26" stroke="#38BDF8" stroke-width="3"/>
+    <circle cx="655" cy="258" r="12" fill="#1A1D26" stroke="#F26B27" stroke-width="3"/>
+    <circle cx="390" cy="365" r="9" fill="#1A1D26" stroke="#FBBF24" stroke-width="3"/>
+  </g>
+</svg>

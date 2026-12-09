@@ -19,6 +19,8 @@
 
 # production
 /build
+/.eventhub-local/
+/public/uploads/
 
 # misc
 .DS_Store

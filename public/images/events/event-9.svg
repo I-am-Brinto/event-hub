@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="bg9" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17121E"/>
+      <stop offset="55%" stop-color="#2D1524"/>
+      <stop offset="100%" stop-color="#1A1D26"/>
+    </linearGradient>
+    <linearGradient id="projBeam" x1="120" y1="150" x2="720" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2EA" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#F26B27" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#F26B27" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg9)"/>
+
+  <!-- Cinema Velvet Curtain Stripes -->
+  <rect x="0" y="0" width="90" height="450" fill="#4C1222" fill-opacity="0.55"/>
+  <rect x="710" y="0" width="90" height="450" fill="#4C1222" fill-opacity="0.55"/>
+
+  <!-- Projector Light Beam -->
+  <polygon points="154,178 720,42 720,388 154,226" fill="url(#projBeam)"/>
+
+  <!-- Film Screen Frame -->
+  <rect x="336" y="86" width="330" height="214" rx="14" fill="#1A1D26" stroke="#FFF2EA" stroke-opacity="0.55" stroke-width="3"/>
+  <rect x="356" y="106" width="290" height="174" rx="8" fill="#231D2D"/>
+  <circle cx="501" cy="193" r="48" fill="#F26B27" fill-opacity="0.22" stroke="#F26B27" stroke-width="2.5"/>
+  <polygon points="488,169 526,193 488,217" fill="#FFF2EA"/>
+
+  <!-- Stylized Film Reel -->
+  <circle cx="174" cy="198" r="68" fill="#1A1D26" stroke="#F26B27" stroke-width="4"/>
+  <circle cx="174" cy="198" r="18" fill="#F26B27"/>
+  <circle cx="174" cy="154" r="12" fill="#FFF2EA" fill-opacity="0.85"/>
+  <circle cx="174" cy="242" r="12" fill="#FFF2EA" fill-opacity="0.85"/>
+  <circle cx="130" cy="198" r="12" fill="#FFF2EA" fill-opacity="0.85"/>
+  <circle cx="218" cy="198" r="12" fill="#FFF2EA" fill-opacity="0.85"/>
+
+  <!-- Red Carpet Perspective -->
+  <polygon points="390,340 610,340 760,450 240,450" fill="#991B1B"/>
+  <line x1="390" y1="340" x2="240" y2="450" stroke="#FBBF24" stroke-width="3"/>
+  <line x1="610" y1="340" x2="760" y2="450" stroke="#FBBF24" stroke-width="3"/>
+
+  <!-- Premiere Stars -->
+  <circle cx="282" cy="96" r="3" fill="#FBBF24"/>
+  <circle cx="660" cy="56" r="2.5" fill="#FFF2EA"/>
+  <circle cx="268" cy="306" r="2.5" fill="#FF9E64"/>
+</svg>

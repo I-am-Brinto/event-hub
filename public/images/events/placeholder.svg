@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="bgP" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F8F6"/>
+      <stop offset="55%" stop-color="#FFF2EA"/>
+      <stop offset="100%" stop-color="#FCE3D2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgP)"/>
+
+  <!-- Subtle Geometric Waves -->
+  <path d="M0 320 C180 245, 360 390, 560 300 C665 252, 745 268, 800 292 L800 450 L0 450 Z" fill="#F26B27" fill-opacity="0.1"/>
+  <path d="M0 365 C220 305, 420 420, 650 345 C715 322, 765 332, 800 348 L800 450 L0 450 Z" fill="#F26B27" fill-opacity="0.16"/>
+
+  <!-- Editorial Card / Ticket Motif -->
+  <rect x="292" y="118" width="216" height="214" rx="28" fill="#FFFFFF" stroke="#EFEFEA" stroke-width="3"/>
+  <circle cx="400" cy="196" r="42" fill="#FFF2EA"/>
+  <rect x="376" y="176" width="48" height="40" rx="10" fill="#F26B27"/>
+  <line x1="386" y1="168" x2="386" y2="180" stroke="#1A1D26" stroke-width="4" stroke-linecap="round"/>
+  <line x1="414" y1="168" x2="414" y2="180" stroke="#1A1D26" stroke-width="4" stroke-linecap="round"/>
+  <line x1="376" y1="190" x2="424" y2="190" stroke="#FFF2EA" stroke-width="2.5"/>
+  <circle cx="400" cy="202" r="5" fill="#FFF2EA"/>
+
+  <rect x="336" y="256" width="128" height="12" rx="6" fill="#1A1D26" fill-opacity="0.85"/>
+  <rect x="358" y="280" width="84" height="9" rx="4.5" fill="#78716C" fill-opacity="0.45"/>
+</svg>

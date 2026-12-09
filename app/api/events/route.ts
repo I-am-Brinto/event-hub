@@ -1,0 +1,11 @@
+import { NextResponse } from "next/server";
+import { z } from "zod";
+import { requireAuth, AuthError } from "@/lib/auth/session";
+import { createEvent, listEvents } from "@/services/event.service";
+import { getErrorStatusCode } from "@/services/errors";
+
+const ticket=z.object({name:z.string().trim().min(2).max(80),description:z.string().max(500).optional(),price:z.coerce.number().min(0).max(100000),total_quantity:z.coerce.number().int().min(1).max(100000)});
+const schema=z.object({title:z.string().trim().min(3).max(160),description:z.string().max(10000).default(""),category_id:z.string().min(1),cover_image:z.string().url().or(z.string().startsWith("/uploads/")).nullable().optional(),location:z.string().trim().min(2).max(120),venue:z.string().trim().min(2).max(180),start_datetime:z.string().datetime({offset:true}),end_datetime:z.string().datetime({offset:true}),status:z.enum(["draft","published"]).default("draft"),ticket_types:z.array(ticket).min(1).max(8)});
+const querySchema=z.object({q:z.string().max(120).optional(),category:z.string().max(80).optional(),location:z.string().max(120).optional(),date:z.enum(["all","upcoming","this_week","this_month"]).or(z.string().regex(/^\d{4}-\d{2}-\d{2}$/)).optional()});
+export async function GET(request:Request){try{const query=querySchema.safeParse(Object.fromEntries(new URL(request.url).searchParams));if(!query.success)return NextResponse.json({data:null,error:"Invalid event filters"},{status:400});const events=await listEvents({...query.data,status:"published"});return NextResponse.json({data:events,error:null});}catch(e){return NextResponse.json({data:null,error:e instanceof Error?e.message:"Could not list events"},{status:getErrorStatusCode(e)});}}
+export async function POST(request:Request){try{const {user}=await requireAuth(["organizer","admin"]);const parsed=schema.safeParse(await request.json());if(!parsed.success)return NextResponse.json({data:null,error:parsed.error.issues[0]?.message||"Invalid event"},{status:400});const event=await createEvent(parsed.data,user);return NextResponse.json({data:event,error:null},{status:201});}catch(e){return NextResponse.json({data:null,error:e instanceof Error?e.message:"Could not create event"},{status:e instanceof AuthError?e.statusCode:getErrorStatusCode(e)});}}

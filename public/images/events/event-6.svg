@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17141F"/>
+      <stop offset="50%" stop-color="#271C30"/>
+      <stop offset="100%" stop-color="#1A1D26"/>
+    </linearGradient>
+    <linearGradient id="runwayLight" x1="400" y1="0" x2="400" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2EA" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#F26B27" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F26B27" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="catwalk" x1="400" y1="220" x2="400" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2E2A3B"/>
+      <stop offset="100%" stop-color="#11131A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg6)"/>
+
+  <!-- Editorial Backdrop Panels -->
+  <rect x="80" y="42" width="130" height="240" rx="4" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="590" y="42" width="130" height="240" rx="4" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+  <!-- Catwalk Floor Perspective -->
+  <polygon points="315,248 485,248 670,450 130,450" fill="url(#catwalk)"/>
+  <line x1="315" y1="248" x2="130" y2="450" stroke="#F26B27" stroke-width="3" stroke-opacity="0.8"/>
+  <line x1="485" y1="248" x2="670" y2="450" stroke="#F26B27" stroke-width="3" stroke-opacity="0.8"/>
+  <line x1="400" y1="248" x2="400" y2="450" stroke="#FFFFFF" stroke-opacity="0.16" stroke-dasharray="10 8"/>
+
+  <!-- Main Runway Spotlight Cone -->
+  <polygon points="360,0 440,0 595,450 205,450" fill="url(#runwayLight)"/>
+  <ellipse cx="400" cy="366" rx="115" ry="24" fill="#FFF2EA" fill-opacity="0.26"/>
+  <ellipse cx="400" cy="366" rx="68" ry="13" fill="#F26B27" fill-opacity="0.35"/>
+
+  <!-- Stylized Avant-Garde Runway Silhouette -->
+  <circle cx="400" cy="128" r="17" fill="#FFF2EA"/>
+  <path d="M384 152 L416 152 L434 226 L464 342 L336 342 L366 226 Z" fill="#1A1D26" stroke="#F26B27" stroke-width="2.5"/>
+  <path d="M372 156 L428 156 L444 196 L356 196 Z" fill="#F26B27"/>
+  <line x1="386" y1="342" x2="380" y2="366" stroke="#FFF2EA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="414" y1="342" x2="420" y2="366" stroke="#FFF2EA" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Audience Camera Flashes -->
+  <circle cx="152" cy="332" r="5" fill="#FFFFFF" fill-opacity="0.75"/>
+  <circle cx="152" cy="332" r="14" fill="#FFFFFF" fill-opacity="0.18"/>
+  <circle cx="654" cy="306" r="4" fill="#FBBF24" fill-opacity="0.8"/>
+  <circle cx="654" cy="306" r="12" fill="#FBBF24" fill-opacity="0.2"/>
+  <circle cx="210" cy="396" r="4" fill="#FFFFFF" fill-opacity="0.5"/>
+  <circle cx="610" cy="388" r="5" fill="#FFFFFF" fill-opacity="0.65"/>
+</svg>

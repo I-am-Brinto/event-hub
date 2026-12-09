@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="bg12" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F8F6"/>
+      <stop offset="55%" stop-color="#FFF2EA"/>
+      <stop offset="100%" stop-color="#F2DFD3"/>
+    </linearGradient>
+    <linearGradient id="lensGlass" x1="310" y1="135" x2="490" y2="315" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#F26B27" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1A1D26" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg12)"/>
+
+  <!-- Viewfinder Rule-of-Thirds Grid -->
+  <g stroke="#1A1D26" stroke-opacity="0.1" stroke-width="1.5" stroke-dasharray="6 6">
+    <line x1="267" y1="36" x2="267" y2="414"/>
+    <line x1="533" y1="36" x2="533" y2="414"/>
+    <line x1="60" y1="150" x2="740" y2="150"/>
+    <line x1="60" y1="300" x2="740" y2="300"/>
+  </g>
+
+  <!-- Corner Viewfinder Brackets -->
+  <g stroke="#F26B27" stroke-width="4" stroke-linecap="round">
+    <path d="M74 96 V56 H114"/>
+    <path d="M686 56 H726 V96"/>
+    <path d="M74 354 V394 H114"/>
+    <path d="M686 394 H726 V354"/>
+  </g>
+
+  <!-- Precision Camera Body -->
+  <rect x="216" y="114" width="368" height="232" rx="28" fill="#1A1D26"/>
+  <path d="M312 114 L336 78 H464 L488 114 Z" fill="#2A2E3B"/>
+  <rect x="248" y="96" width="44" height="18" rx="6" fill="#F26B27"/>
+  <circle cx="534" cy="152" r="10" fill="#F26B27"/>
+
+  <!-- Multi-Ring Optical Lens -->
+  <circle cx="400" cy="230" r="96" fill="#11131A" stroke="#3B4154" stroke-width="8"/>
+  <circle cx="400" cy="230" r="76" fill="url(#lensGlass)" stroke="#F26B27" stroke-opacity="0.6" stroke-width="2.5"/>
+  <circle cx="400" cy="230" r="46" fill="#1A1D26" stroke="#FFF2EA" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="400" cy="230" r="20" fill="#0F172A"/>
+
+  <!-- Iridescent Lens Reflections -->
+  <ellipse cx="378" cy="198" rx="22" ry="11" transform="rotate(-28 378 198)" fill="#FFFFFF" fill-opacity="0.45"/>
+  <circle cx="426" cy="252" r="9" fill="#FF9E64" fill-opacity="0.65"/>
+  <circle cx="440" cy="264" r="4.5" fill="#38BDF8" fill-opacity="0.75"/>
+</svg>

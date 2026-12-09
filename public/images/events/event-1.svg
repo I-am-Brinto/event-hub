@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141328"/>
+      <stop offset="55%" stop-color="#27184A"/>
+      <stop offset="100%" stop-color="#4A1D3B"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#F26B27" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#EC4899" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#141328" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beamL" x1="180" y1="0" x2="460" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB27D" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F26B27" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamR" x1="620" y1="0" x2="340" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="240" x2="800" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F26B27"/>
+      <stop offset="50%" stop-color="#FF9E64"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg1)"/>
+  <rect width="800" height="450" fill="url(#glow1)"/>
+
+  <!-- Atmospheric stars / confetti -->
+  <circle cx="96" cy="72" r="2" fill="#FFE4D6" fill-opacity="0.6"/>
+  <circle cx="174" cy="128" r="1.5" fill="#FFFFFF" fill-opacity="0.5"/>
+  <circle cx="645" cy="84" r="2.5" fill="#FBBF24" fill-opacity="0.65"/>
+  <circle cx="712" cy="142" r="1.8" fill="#FFFFFF" fill-opacity="0.45"/>
+  <circle cx="412" cy="58" r="2" fill="#FF9E64" fill-opacity="0.7"/>
+
+  <!-- Stage Truss & Spotlights -->
+  <polygon points="150,0 215,0 510,415 335,415" fill="url(#beamL)"/>
+  <polygon points="585,0 650,0 465,415 290,415" fill="url(#beamR)"/>
+  <line x1="120" y1="26" x2="680" y2="26" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="182" cy="26" r="10" fill="#FFB27D"/>
+  <circle cx="400" cy="26" r="11" fill="#F26B27"/>
+  <circle cx="618" cy="26" r="10" fill="#C4B5FD"/>
+
+  <!-- Neon Sound Waves -->
+  <path d="M-20 260 C110 175, 210 330, 340 240 C460 155, 570 325, 700 225 C750 185, 785 200, 820 220" stroke="url(#waveGrad)" stroke-width="6" stroke-linecap="round" opacity="0.95"/>
+  <path d="M-20 282 C125 205, 225 352, 360 264 C480 185, 595 342, 725 245 C765 215, 795 225, 820 238" stroke="#FBBF24" stroke-width="2.5" stroke-opacity="0.65"/>
+  <path d="M-20 238 C95 150, 195 305, 325 215 C445 132, 555 298, 685 202 C740 162, 780 180, 820 198" stroke="#FFFFFF" stroke-width="1.8" stroke-opacity="0.3"/>
+
+  <!-- Stage Deck & Equalizer Bars -->
+  <rect x="190" y="318" width="420" height="14" rx="7" fill="#1A1D26" stroke="#F26B27" stroke-opacity="0.5"/>
+  <g fill="#F26B27" fill-opacity="0.85">
+    <rect x="242" y="280" width="12" height="34" rx="4"/>
+    <rect x="266" y="254" width="12" height="60" rx="4" fill="#FF8C4B"/>
+    <rect x="290" y="232" width="12" height="82" rx="4" fill="#FBBF24"/>
+    <rect x="314" y="264" width="12" height="50" rx="4"/>
+    <rect x="474" y="262" width="12" height="52" rx="4"/>
+    <rect x="498" y="226" width="12" height="88" rx="4" fill="#FBBF24"/>
+    <rect x="522" y="250" width="12" height="64" rx="4" fill="#FF8C4B"/>
+    <rect x="546" y="276" width="12" height="38" rx="4"/>
+  </g>
+
+  <!-- Central Stage Arch -->
+  <circle cx="400" cy="246" r="64" fill="#1A1D26" fill-opacity="0.72" stroke="#FF9E64" stroke-width="3"/>
+  <circle cx="400" cy="246" r="44" fill="#F26B27" fill-opacity="0.24" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <path d="M388 226 L422 246 L388 266 Z" fill="#FFF2EA"/>
+
+  <!-- Crowd Silhouette -->
+  <path d="M0 450 L0 392 Q35 372 68 394 Q102 368 138 390 Q175 365 212 392 Q255 362 296 388 Q340 364 382 390 Q420 360 462 388 Q505 366 544 392 Q585 364 628 390 Q672 368 712 392 Q756 372 800 394 L800 450 Z" fill="#0E0D1B"/>
+  <path d="M0 450 L0 412 Q55 394 115 414 Q185 390 245 416 Q315 392 385 416 Q460 392 525 416 Q595 394 665 414 Q735 396 800 412 L800 450 Z" fill="#1A1D26"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0D3B2E"/>
+    </linearGradient>
+    <linearGradient id="floodL" x1="120" y1="20" x2="430" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floodR" x1="680" y1="20" x2="370" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F26B27" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="turf" x1="400" y1="265" x2="400" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#15803D"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg4)"/>
+
+  <!-- Stadium Bowl Tier Arcs -->
+  <path d="M60 290 Q400 130 740 290" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="18" stroke-linecap="round"/>
+  <path d="M100 305 Q400 165 700 305" stroke="#F26B27" stroke-opacity="0.3" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Stadium Floodlight Towers -->
+  <rect x="116" y="40" width="64" height="36" rx="8" fill="#1E293B" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="132" cy="58" r="5" fill="#FFFFFF"/>
+  <circle cx="148" cy="58" r="5" fill="#FDE68A"/>
+  <circle cx="164" cy="58" r="5" fill="#FFFFFF"/>
+
+  <rect x="620" y="40" width="64" height="36" rx="8" fill="#1E293B" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="636" cy="58" r="5" fill="#FFFFFF"/>
+  <circle cx="652" cy="58" r="5" fill="#FDE68A"/>
+  <circle cx="668" cy="58" r="5" fill="#FFFFFF"/>
+
+  <!-- Light Cones -->
+  <polygon points="122,76 174,76 520,420 260,420" fill="url(#floodL)"/>
+  <polygon points="626,76 678,76 540,420 280,420" fill="url(#floodR)"/>
+
+  <!-- Championship Turf & Track -->
+  <ellipse cx="400" cy="405" rx="440" ry="135" fill="url(#turf)"/>
+  <ellipse cx="400" cy="405" rx="345" ry="96" stroke="#F26B27" stroke-width="10" stroke-opacity="0.88"/>
+  <ellipse cx="400" cy="405" rx="260" ry="66" stroke="#FFFFFF" stroke-width="2.5" stroke-opacity="0.5"/>
+  <line x1="400" y1="270" x2="400" y2="450" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="2"/>
+
+  <!-- Championship Trophy / Emblem -->
+  <circle cx="400" cy="212" r="54" fill="#1A1D26" fill-opacity="0.85" stroke="#F26B27" stroke-width="3"/>
+  <path d="M380 192 H420 V208 C420 222 411 232 400 232 C389 232 380 222 380 208 Z" fill="#F26B27"/>
+  <rect x="395" y="232" width="10" height="12" fill="#FBBF24"/>
+  <rect x="384" y="244" width="32" height="7" rx="3.5" fill="#FFF2EA"/>
+  <path d="M380 196 H371 C371 210 375 216 382 216" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <path d="M420 196 H429 C429 210 425 216 418 216" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+</svg>

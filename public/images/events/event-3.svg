@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2EA"/>
+      <stop offset="50%" stop-color="#FDE2D0"/>
+      <stop offset="100%" stop-color="#F6C5A7"/>
+    </linearGradient>
+    <radialGradient id="candleGlow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F26B27" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <rect width="800" height="450" fill="url(#candleGlow)"/>
+
+  <!-- Warm Linen Table Runner -->
+  <rect x="64" y="46" width="672" height="358" rx="34" fill="#FFFFFF" fill-opacity="0.55" stroke="#E9C7B0" stroke-width="2"/>
+  <rect x="295" y="46" width="210" height="358" fill="#F26B27" fill-opacity="0.1"/>
+
+  <!-- Left Artisan Dish -->
+  <circle cx="215" cy="225" r="96" fill="#FFFFFF" stroke="#E6D5C8" stroke-width="3"/>
+  <circle cx="215" cy="225" r="72" fill="#FFF7F2" stroke="#F26B27" stroke-opacity="0.25" stroke-width="1.5"/>
+  <circle cx="204" cy="214" r="30" fill="#F26B27" fill-opacity="0.88"/>
+  <circle cx="242" cy="238" r="22" fill="#2F6B4F" fill-opacity="0.85"/>
+  <circle cx="195" cy="250" r="14" fill="#FBBF24"/>
+  <path d="M188 188 Q216 172 246 192" stroke="#1A1D26" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Center Hero Tasting Platter -->
+  <circle cx="400" cy="225" r="112" fill="#1A1D26"/>
+  <circle cx="400" cy="225" r="92" fill="#262A36" stroke="#F26B27" stroke-opacity="0.4" stroke-width="2"/>
+  <!-- Culinary Elements -->
+  <circle cx="375" cy="205" r="32" fill="#F26B27"/>
+  <circle cx="428" cy="208" r="26" fill="#FF9E64"/>
+  <circle cx="406" cy="256" r="28" fill="#FDE68A"/>
+  <circle cx="364" cy="248" r="16" fill="#34D399"/>
+  <path d="M352 178 C375 162, 412 162, 438 182" stroke="#FFF2EA" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Right Citrus & Dessert Bowl -->
+  <circle cx="595" cy="180" r="66" fill="#FFFFFF" stroke="#E6D5C8" stroke-width="3"/>
+  <circle cx="595" cy="180" r="46" fill="#FFF2EA"/>
+  <circle cx="595" cy="180" r="28" fill="#F26B27"/>
+  <line x1="595" y1="152" x2="595" y2="208" stroke="#FFF2EA" stroke-width="2"/>
+  <line x1="567" y1="180" x2="623" y2="180" stroke="#FFF2EA" stroke-width="2"/>
+
+  <!-- Wine Glasses & Botanical Accents -->
+  <circle cx="578" cy="316" r="34" fill="#FFFFFF" fill-opacity="0.82" stroke="#E6D5C8" stroke-width="2"/>
+  <circle cx="578" cy="316" r="22" fill="#9F1239" fill-opacity="0.82"/>
+  <circle cx="654" cy="292" r="26" fill="#FFFFFF" fill-opacity="0.82" stroke="#E6D5C8" stroke-width="2"/>
+  <circle cx="654" cy="292" r="16" fill="#FBBF24" fill-opacity="0.75"/>
+
+  <!-- Olive Branch / Herbs -->
+  <path d="M115 330 Q150 296 196 318" stroke="#2F6B4F" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="136" cy="310" rx="10" ry="5" transform="rotate(-35 136 310)" fill="#3F8F68"/>
+  <ellipse cx="164" cy="304" rx="10" ry="5" transform="rotate(-10 164 304)" fill="#2F6B4F"/>
+  <ellipse cx="148" cy="328" rx="9" ry="5" transform="rotate(20 148 328)" fill="#3F8F68"/>
+</svg>

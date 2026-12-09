@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="bg11" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1017"/>
+      <stop offset="55%" stop-color="#181D2B"/>
+      <stop offset="100%" stop-color="#1E142B"/>
+    </linearGradient>
+    <radialGradient id="arenaGlow" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#F26B27" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0D1017" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg11)"/>
+  <rect width="800" height="450" fill="url(#arenaGlow)"/>
+
+  <!-- Cyber Perspective Floor Grid -->
+  <g stroke="#06B6D4" stroke-opacity="0.24" stroke-width="1.5">
+    <line x1="0" y1="330" x2="800" y2="330"/>
+    <line x1="0" y1="364" x2="800" y2="364"/>
+    <line x1="0" y1="404" x2="800" y2="404"/>
+    <line x1="400" y1="300" x2="80" y2="450"/>
+    <line x1="400" y1="300" x2="240" y2="450"/>
+    <line x1="400" y1="300" x2="400" y2="450"/>
+    <line x1="400" y1="300" x2="560" y2="450"/>
+    <line x1="400" y1="300" x2="720" y2="450"/>
+  </g>
+
+  <!-- Hexagonal Esports Arena Shield -->
+  <polygon points="400,66 544,148 544,274 400,356 256,274 256,148" fill="#141824" stroke="#06B6D4" stroke-width="3" stroke-opacity="0.7"/>
+  <polygon points="400,88 524,159 524,263 400,334 276,263 276,159" fill="#1A1D26" stroke="#F26B27" stroke-width="3"/>
+
+  <!-- Stylized Game Controller Emblem -->
+  <rect x="322" y="176" width="156" height="72" rx="34" fill="#252A3B" stroke="#FFF2EA" stroke-width="2.5"/>
+  <!-- D-Pad -->
+  <rect x="356" y="198" width="10" height="28" rx="3" fill="#06B6D4"/>
+  <rect x="347" y="207" width="28" height="10" rx="3" fill="#06B6D4"/>
+  <!-- Action Buttons -->
+  <circle cx="436" cy="200" r="6" fill="#F26B27"/>
+  <circle cx="452" cy="212" r="6" fill="#FBBF24"/>
+  <circle cx="436" cy="224" r="6" fill="#34D399"/>
+  <circle cx="420" cy="212" r="6" fill="#38BDF8"/>
+
+  <!-- Side Neon Wings -->
+  <path d="M96 168 L210 168 L178 212 L210 256 L96 256" stroke="#F26B27" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M704 168 L590 168 L622 212 L590 256 L704 256" stroke="#06B6D4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
